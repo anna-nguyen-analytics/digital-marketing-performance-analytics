@@ -47,6 +47,3 @@ The projects cover different stages of the marketing process, from evaluating ex
 
 Each project is organised in a separate folder containing its own README, project documentation, analytical outputs, and supporting materials.
 
-## Project Context
-
-This portfolio includes individual analytical work and collaborative business case projects. Campaign strategies, budget allocations, and forecast KPIs are presented as proposals rather than
