@@ -25,14 +25,7 @@ A collection of digital marketing analytics and campaign strategy projects focus
 | Customer Engagement | CRM Marketing, Affiliate Marketing, UGC |
 | Strategy & Planning | Consumer Insights, Campaign Strategy, Go-to-Market Planning |
 
-## Selected Projects
-
-### Marketing Performance Analytics
-
-- [Marketing Campaign Performance Analysis](./marketing-performance-dashboard/) — Power BI analysis of Google Ads, Facebook Ads, and LinkedIn Ads, focusing on channel effectiveness, ROAS, CPA, conversion funnel performance, and audience insights.
-
-### Digital Campaign Strategy
-
+## Selected Project
 - [Klook Integrated Performance Marketing Campaign Strategy](./klook-performance-marketing-strategy/) — A collaborative business case developing an integrated Play–Stay–Move campaign through media planning, consumer insights, budget allocation, and conversion optimisation.
 
 - [Logitech Mobi Fold: Performance Marketing & Go-to-Market Strategy](./logitech-mobi-fold-campaign-strategy/) — A collaborative product launch proposal focused on performance diagnosis, multichannel media planning, conversion optimisation, and campaign measurement.
